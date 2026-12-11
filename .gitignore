@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- ProMag fixture additions (paste at the bottom of .gitignore) ---
+ 
+# WiFi password and ntfy topic. Never commit. Use fixture_secrets_example.py as the template.
+fixture_secrets.py
+ 
+# Pico crash dumps
+crash.txt
+ 
+# macOS / Windows clutter
+.DS_Store
+Thumbs.db
+ 
+# SolidWorks temporary/lock files (start with ~$)
+~$*
